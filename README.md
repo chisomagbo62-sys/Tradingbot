@@ -1,0 +1,2 @@
+# Tradingbot
+Make it profitable 
